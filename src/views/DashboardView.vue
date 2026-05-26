@@ -6,6 +6,7 @@ import { getFrontProductById } from '../services/frontoffice/products'
 import { computePriceTtc, getTaxRateForGroup } from '../services/frontoffice/taxService'
 import { getXmlClient } from '../api/xmlClient'
 
+
 const pad2 = (value) => String(value).padStart(2, '0')
 
 const getTodayDate = () => {
