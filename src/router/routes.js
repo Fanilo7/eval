@@ -14,6 +14,7 @@ import FrontOrdersView from '../views/front/FrontOrdersView.vue'
 import FrontOrderDetailView from '../views/front/FrontOrderDetailView.vue'
 import FrontDuplicateOrderView from '../views/front/FrontDuplicateOrderView.vue'
 import FrontLoginView from '../views/front/FrontLoginView.vue'
+import FrontStockView from '../views/front/FrontStockView.vue'
 import { beneficeRoute } from '../views/benefice/beneficeRoute'
 
 const routes = [
@@ -116,6 +117,12 @@ const routes = [
 		name: 'front-order-duplicate',
 		component: FrontDuplicateOrderView,
 		meta: { requiresAuth: false, layout: 'front', frontAuth: true },
+	},
+	{
+		path: '/front/stock',
+		name: 'front-stock',
+		component: FrontStockView,
+		meta: { requiresAuth: false, layout: 'front' },
 	},
 	beneficeRoute,
 ]

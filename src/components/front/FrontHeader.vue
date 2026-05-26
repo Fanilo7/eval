@@ -29,6 +29,7 @@ const navItems = computed(() => {
     { label: 'Catalogue', to: '/front/products' },
     { label: 'Panier', to: '/front/cart' },
     { label: 'Mes commandes', to: '/front/orders' },
+    { label: 'Stock disponible', to: '/front/stock' },
   ]
 
   if (!isRealCustomer.value) {
