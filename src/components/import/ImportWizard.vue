@@ -15,7 +15,6 @@
       </div>
     </div>
 
-    <!-- ── Stepper ── -->
     <div class="wizard-stepper">
       <div
         v-for="(step, index) in steps"
